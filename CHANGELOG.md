@@ -10,7 +10,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Planned
 
-- Tracking ideas? Open a [feature request](https://github.com/GUMMIIII/takserver_ota/issues/new?template=feature_request.yml).
+- Tracking ideas? Open a [feature request](https://github.com/concealed-i-see-u/takserver_ota/issues/new?template=feature_request.yml).
 
 ---
 

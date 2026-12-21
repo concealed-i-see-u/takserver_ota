@@ -6,7 +6,7 @@ If you find a security issue in TAKOTA, **please do not open a public GitHub iss
 
 ### Preferred: GitHub Security Advisory
 
-Use the **[private vulnerability reporting form](https://github.com/GUMMIIII/takserver_ota/security/advisories/new)** on this repository. This routes directly to the maintainer and lets us track the fix without exposing the issue.
+Use the **[private vulnerability reporting form](https://github.com/concealed-i-see-u/takserver_ota/security/advisories/new)** on this repository. This routes directly to the maintainer and lets us track the fix without exposing the issue.
 
 ### Alternative
 

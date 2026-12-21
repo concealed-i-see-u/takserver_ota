@@ -9,7 +9,7 @@ body:
         as you can — it helps me reproduce and fix it faster.
 
         For security issues, do not use this form. See
-        [SECURITY.md](https://github.com/GUMMIIII/takserver_ota/blob/main/SECURITY.md).
+        [SECURITY.md](https://github.com/concealed-i-see-u/takserver_ota/blob/main/SECURITY.md).
 
   - type: input
     id: version
